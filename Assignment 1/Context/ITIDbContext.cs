@@ -1,4 +1,5 @@
 ﻿using Assignment_1.Models;
+using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -18,16 +19,15 @@ namespace Assignment_1.Context
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
-            // apply all configurations in assembly (Fluent API)
             modelBuilder.ApplyConfigurationsFromAssembly(Assembly.GetExecutingAssembly());
         }
 
-        public DbSet<Student> Students { get; set; } = null!;
-        public DbSet<Instructor> Instructors { get; set; } = null!;
-        public DbSet<Department> Departments { get; set; } = null!;
-        public DbSet<Course> Courses { get; set; } = null!;
-        public DbSet<Topic> Topics { get; set; } = null!;
-        public DbSet<Stud_Course> Stud_Courses { get; set; } = null!;
-        public DbSet<Cousre_Inst> Course_Insts { get; set; } = null!;
+        public DbSet<Student> Students { get; set; }
+        public DbSet<Instructor> Instructors { get; set; }
+        public DbSet<Department> Departments { get; set; }
+        public DbSet<Course> Courses { get; set; }
+        public DbSet<Topic> Topics { get; set; }
+        public DbSet<Stud_Course> Stud_Courses { get; set; }
+        public DbSet<Cousre_Inst> Course_Insts { get; set; }
     }
 }
